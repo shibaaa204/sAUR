@@ -6,5 +6,6 @@ google-chrome
 zen-browser-bin
 pipes.sh
 cbonsai
-pokeget
 sonora-bin
+dux-greeter-bin
+dux-qt-runtime-bin
